@@ -4,6 +4,26 @@ A Chinese place-search prototype with keyword overlap, BM25, multilingual MPNet 
 
 Repository: [shile-source/cps5801-ouhai-place-retrieval](https://github.com/shile-source/cps5801-ouhai-place-retrieval).
 
+## Purpose-aware product update on 29 November 2026
+
+The new product entry combines the selected live retriever with a separate, inspectable purpose layer: primary activity, secondary preferences, exclusions and confirmation of unsupported mandatory conditions. The backend ranks the full eligible small corpus; the product removes primary nonmatches and orders remaining records by purpose fit, documented preferences, relative recorded quantities where requested, then retrieval rank. Each card distinguishes source evidence, ordinary-use inference and unknown details. Parks can match greenery without proving picnic permission, and a shared sports date is an explicit possible activity rather than an asserted source fact. This is domain rules plus pretrained semantic retrieval, **not a general reasoning language model**. Product ordering never replaces frozen research rankings, human judgments or old metrics.
+
+After starting the public CPU service below, open a second terminal in the repository and run:
+
+```powershell
+.\Start-Smart-Demo.ps1 -PublicData
+```
+
+Open `http://127.0.0.1:8781/`. The source-only backend remains on 8779. Start the optional GPU backend described below before this facade to select BGE. In the author's local workspace, start `Start-Demo.ps1`, then `Start-Smart-Demo.ps1`, and open `http://127.0.0.1:8780/` for the 151-record product. These addresses work only on the same computer while the corresponding services run. The facade does not load a second model or silently switch methods after a failure.
+
+Fourteen assistant-authored public CPU functional cases pass and can be reproduced without models:
+
+```powershell
+.\Start-Project.ps1 -m experiments.check_product_function_20261129
+```
+
+These cases target reported defects and are not independent relevance labels or an accuracy claim. See [product integration and limits](docs/PRODUCT_INTEGRATION_20261129.md). Latest manuscript: [product revision](docs/CONFERENCE_PAPER_PRODUCT_20261129.md); [updated defense notes](docs/DEFENSE_NOTES_PRODUCT_ZH_20261129.md). Earlier dated manuscripts remain historical versions.
+
 ## Latest evidence on 28 November 2026
 
 The public package contains a reconstructible **114-record OSM corpus**, a frozen **30-query engineering protocol**, **472 raw observation rows** and scripts that recompute every new result table. Keyword, BM25 and BGE share the same four text fields, identifiers and supported-fact filtering rules. The public engineering experiment used one FP16 BGE load on an RTX 4060 Laptop GPU and completed 450 measured searches plus warm-up, cold-start and filter checks.

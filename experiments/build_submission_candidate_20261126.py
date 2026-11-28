@@ -24,7 +24,7 @@ EXPERIMENTS=(
     'fetch_activity_places_20261126.py','prepare_activity_snapshot_20261126.py',
     'summarize_spotcheck_20261127.py','check_residency_repair_20261127.py',
     'prepare_public_study_20261128.py','run_public_study_20261128.py','reproduce_public_engineering_20261128.py',
-    'reproduce_spotcheck_20261128.py')
+    'reproduce_spotcheck_20261128.py','check_product_function_20261129.py')
 BLOCKED_PARTS={'apps','.venv','.cache','.git','__pycache__','labels','queries'}
 TOKEN=re.compile(rb'(?:gh[pousr]_[A-Za-z0-9]{30,}|sk-[A-Za-z0-9]{35,}|-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----)')
 
@@ -44,7 +44,7 @@ def main():
         planned[str(target or relative).replace('\\','/')]=(source,body)
     for path in (ROOT/'src').rglob('*'):
         if path.is_file() and path.suffix in ('.py','.html') and '__pycache__' not in path.parts:add(path)
-    for relative in ('src/demo/map.js','src/demo/map.css','src/demo/vendor/leaflet-1.9.4/leaflet.js',
+    for relative in ('src/demo/map.js','src/demo/map.css','src/demo/smart.js','src/demo/smart.css','src/demo/vendor/leaflet-1.9.4/leaflet.js',
                      'src/demo/vendor/leaflet-1.9.4/leaflet.css','src/demo/vendor/leaflet-1.9.4/LICENSE',
                      'src/demo/vendor/leaflet-1.9.4/PROVENANCE.json'):
         add(ROOT/relative)
@@ -52,7 +52,7 @@ def main():
         if path.suffix in ('.py','.js') and path.name not in ('test_storage_monitor.py','test_stage5_study_data.py'):
             add(path)
     for name in EXPERIMENTS:add(ROOT/'experiments'/name)
-    for name in ('Start-Project.ps1','Start-Demo.ps1','Start-Second-Rater.ps1','Start-Open-Demo.ps1','Start-Review-Demo.ps1','Start-Adjudication.ps1','Start-Assisted-Review.ps1','Start-Query-Intake.ps1','Start-Spotcheck.ps1','Start-Open-Activity-Demo.ps1',
+    for name in ('Start-Project.ps1','Start-Demo.ps1','Start-Smart-Demo.ps1','Start-Second-Rater.ps1','Start-Open-Demo.ps1','Start-Review-Demo.ps1','Start-Adjudication.ps1','Start-Assisted-Review.ps1','Start-Query-Intake.ps1','Start-Spotcheck.ps1','Start-Open-Activity-Demo.ps1',
                  'requirements.txt','requirements-gpu.txt','requirements-encoder.txt','requirements-bge-helper.txt',
                  'pytest.ini','LICENSE','AI_DISCLOSURE.md','THIRD_PARTY_NOTICES.md'):
         add(ROOT/name)
@@ -81,6 +81,11 @@ def main():
     for name in ('PUBLIC_ENGINEERING_20261128.md','CONFERENCE_PAPER_20261128.md','DEFENSE_NOTES_ZH_20261128.md'):
         add(ROOT/'docs'/name)
     add(ROOT/'results/spotcheck_completed_20261128.json')
+    add(ROOT/'configs/product_function_checks_20261129.json')
+    add(ROOT/'results/product_function_20261129.json')
+    add(ROOT/'results/product_live_integration_20261129.json')
+    for name in ('PRODUCT_INTEGRATION_20261129.md','CONFERENCE_PAPER_PRODUCT_20261129.md','DEFENSE_NOTES_PRODUCT_ZH_20261129.md'):
+        add(ROOT/'docs'/name)
     for name in ('CONFERENCE_PAPER_AFTER_SPOTCHECK_20261128.md','DEFENSE_NOTES_AFTER_SPOTCHECK_ZH_20261128.md'):
         add(ROOT/'docs'/name)
     for name in ('pilot_metric_inputs.json','three_method_function.json','sampled_agreement_summary.json','keyword_supplement_v1_20261126.json','bge_supplement_v1_20261126.json','post_review_sensitivity_v1_20261126.json'):add(ROOT/'results'/name)

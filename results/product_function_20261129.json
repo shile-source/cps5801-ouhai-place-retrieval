@@ -1,0 +1,1509 @@
+{
+  "scope": "AI-authored functional cases derived from reported defects; not independent relevance labels or accuracy estimates",
+  "pipeline_version": "purpose_recommendation_v1_20261129",
+  "method": "bm25",
+  "cases_passed": 14,
+  "cases_total": 14,
+  "corpus_sha256": "565d6fac88bc11959ae03564a44841a9d60aba49af0b748343dc032c108298b8",
+  "spec_sha256": "ba8cd63e5efd56cdc3f4d790c1967c64a816c74731edcb4623804b411f20e1af",
+  "human_labels_created": 0,
+  "model_inference": false,
+  "observations": [
+    {
+      "case_id": "reading_not_park",
+      "passed": true,
+      "needs_confirmation": false,
+      "results": [
+        {
+          "poi_id": "osm_node_11578994770",
+          "category": "图书馆",
+          "assessment": {
+            "fit": 2,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：图书馆",
+              "按来源类别筛选的候选用途：阅读场所"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [],
+            "unverified": [
+              "藏书量未记载。",
+              "“充足/丰富”由你判断，不默认套用数值阈值。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "reading",
+            "quantity_values_for_sort": [
+              -1
+            ],
+            "match_label": "主要用途匹配",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_node_11617938336",
+          "category": "图书馆",
+          "assessment": {
+            "fit": 2,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：图书馆",
+              "按来源类别筛选的候选用途：阅读场所"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [],
+            "unverified": [
+              "藏书量未记载。",
+              "“充足/丰富”由你判断，不默认套用数值阈值。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "reading",
+            "quantity_values_for_sort": [
+              -1
+            ],
+            "match_label": "主要用途匹配",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_way_376003430",
+          "category": "图书馆",
+          "assessment": {
+            "fit": 2,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：图书馆",
+              "按来源类别筛选的候选用途：阅读场所"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [],
+            "unverified": [
+              "藏书量未记载。",
+              "“充足/丰富”由你判断，不默认套用数值阈值。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "reading",
+            "quantity_values_for_sort": [
+              -1
+            ],
+            "match_label": "主要用途匹配",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_way_514673571",
+          "category": "图书馆",
+          "assessment": {
+            "fit": 2,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：图书馆",
+              "按来源类别筛选的候选用途：阅读场所"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [],
+            "unverified": [
+              "藏书量未记载。",
+              "“充足/丰富”由你判断，不默认套用数值阈值。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "reading",
+            "quantity_values_for_sort": [
+              -1
+            ],
+            "match_label": "主要用途匹配",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_way_895905506",
+          "category": "图书馆",
+          "assessment": {
+            "fit": 2,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：图书馆",
+              "按来源类别筛选的候选用途：阅读场所"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [],
+            "unverified": [
+              "藏书量未记载。",
+              "“充足/丰富”由你判断，不默认套用数值阈值。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "reading",
+            "quantity_values_for_sort": [
+              -1
+            ],
+            "match_label": "主要用途匹配",
+            "not_a_human_grade": true
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "green_picnic_partial",
+      "passed": true,
+      "needs_confirmation": false,
+      "results": [
+        {
+          "poi_id": "osm_node_12132373350",
+          "category": "公园",
+          "assessment": {
+            "fit": 2,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：公园",
+              "按来源类别筛选的候选用途：园林绿地"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [
+              "根据类别可考虑“野餐休闲”，具体场地和使用条件仍需确认。"
+            ],
+            "unverified": [
+              "是否允许野餐及具体场地未核实。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "green",
+            "quantity_values_for_sort": [],
+            "match_label": "主要用途匹配",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_relation_11867625",
+          "category": "公园",
+          "assessment": {
+            "fit": 2,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：公园",
+              "按来源类别筛选的候选用途：园林绿地"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [
+              "根据类别可考虑“野餐休闲”，具体场地和使用条件仍需确认。"
+            ],
+            "unverified": [
+              "是否允许野餐及具体场地未核实。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "green",
+            "quantity_values_for_sort": [],
+            "match_label": "主要用途匹配",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_way_1008977206",
+          "category": "公园",
+          "assessment": {
+            "fit": 2,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：公园",
+              "按来源类别筛选的候选用途：园林绿地"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [
+              "根据类别可考虑“野餐休闲”，具体场地和使用条件仍需确认。"
+            ],
+            "unverified": [
+              "是否允许野餐及具体场地未核实。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "green",
+            "quantity_values_for_sort": [],
+            "match_label": "主要用途匹配",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_way_1145549215",
+          "category": "公园",
+          "assessment": {
+            "fit": 2,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：公园",
+              "按来源类别筛选的候选用途：园林绿地"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [
+              "根据类别可考虑“野餐休闲”，具体场地和使用条件仍需确认。"
+            ],
+            "unverified": [
+              "是否允许野餐及具体场地未核实。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "green",
+            "quantity_values_for_sort": [],
+            "match_label": "主要用途匹配",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_way_1283326214",
+          "category": "公园",
+          "assessment": {
+            "fit": 2,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：公园",
+              "按来源类别筛选的候选用途：园林绿地"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [
+              "根据类别可考虑“野餐休闲”，具体场地和使用条件仍需确认。"
+            ],
+            "unverified": [
+              "是否允许野餐及具体场地未核实。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "green",
+            "quantity_values_for_sort": [],
+            "match_label": "主要用途匹配",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_way_1319719830",
+          "category": "公园",
+          "assessment": {
+            "fit": 2,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：公园",
+              "按来源类别筛选的候选用途：园林绿地"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [
+              "根据类别可考虑“野餐休闲”，具体场地和使用条件仍需确认。"
+            ],
+            "unverified": [
+              "是否允许野餐及具体场地未核实。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "green",
+            "quantity_values_for_sort": [],
+            "match_label": "主要用途匹配",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_way_1373611868",
+          "category": "公园",
+          "assessment": {
+            "fit": 2,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：公园",
+              "按来源类别筛选的候选用途：园林绿地"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [
+              "根据类别可考虑“野餐休闲”，具体场地和使用条件仍需确认。"
+            ],
+            "unverified": [
+              "是否允许野餐及具体场地未核实。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "green",
+            "quantity_values_for_sort": [],
+            "match_label": "主要用途匹配",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_way_778864105",
+          "category": "公园",
+          "assessment": {
+            "fit": 2,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：公园",
+              "按来源类别筛选的候选用途：园林绿地"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [
+              "根据类别可考虑“野餐休闲”，具体场地和使用条件仍需确认。"
+            ],
+            "unverified": [
+              "是否允许野餐及具体场地未核实。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "green",
+            "quantity_values_for_sort": [],
+            "match_label": "主要用途匹配",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_way_848331750",
+          "category": "公园",
+          "assessment": {
+            "fit": 2,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：公园",
+              "按来源类别筛选的候选用途：园林绿地"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [
+              "根据类别可考虑“野餐休闲”，具体场地和使用条件仍需确认。"
+            ],
+            "unverified": [
+              "是否允许野餐及具体场地未核实。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "green",
+            "quantity_values_for_sort": [],
+            "match_label": "主要用途匹配",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_way_866792666",
+          "category": "公园",
+          "assessment": {
+            "fit": 2,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：公园",
+              "按来源类别筛选的候选用途：园林绿地"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [
+              "根据类别可考虑“野餐休闲”，具体场地和使用条件仍需确认。"
+            ],
+            "unverified": [
+              "是否允许野餐及具体场地未核实。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "green",
+            "quantity_values_for_sort": [],
+            "match_label": "主要用途匹配",
+            "not_a_human_grade": true
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "shopping_not_reading",
+      "passed": true,
+      "needs_confirmation": false,
+      "results": [
+        {
+          "poi_id": "osm_node_12134434528",
+          "category": "购物中心",
+          "assessment": {
+            "fit": 2,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：购物中心",
+              "按来源类别筛选的候选用途：逛街购物"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [],
+            "unverified": [
+              "具体桌游设施未核实。",
+              "次要偏好“娱乐游乐”未有独立证据。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "shopping",
+            "quantity_values_for_sort": [],
+            "match_label": "主要用途匹配",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_node_8269489233",
+          "category": "购物中心",
+          "assessment": {
+            "fit": 2,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：购物中心",
+              "按来源类别筛选的候选用途：逛街购物"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [],
+            "unverified": [
+              "具体桌游设施未核实。",
+              "次要偏好“娱乐游乐”未有独立证据。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "shopping",
+            "quantity_values_for_sort": [],
+            "match_label": "主要用途匹配",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_node_8278871041",
+          "category": "购物中心",
+          "assessment": {
+            "fit": 2,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：购物中心",
+              "按来源类别筛选的候选用途：逛街购物"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [],
+            "unverified": [
+              "具体桌游设施未核实。",
+              "次要偏好“娱乐游乐”未有独立证据。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "shopping",
+            "quantity_values_for_sort": [],
+            "match_label": "主要用途匹配",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_way_375962108",
+          "category": "购物中心",
+          "assessment": {
+            "fit": 2,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：购物中心",
+              "按来源类别筛选的候选用途：逛街购物"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [],
+            "unverified": [
+              "具体桌游设施未核实。",
+              "次要偏好“娱乐游乐”未有独立证据。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "shopping",
+            "quantity_values_for_sort": [],
+            "match_label": "主要用途匹配",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_way_839848498",
+          "category": "购物中心",
+          "assessment": {
+            "fit": 2,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：购物中心",
+              "按来源类别筛选的候选用途：逛街购物"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [],
+            "unverified": [
+              "具体桌游设施未核实。",
+              "次要偏好“娱乐游乐”未有独立证据。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "shopping",
+            "quantity_values_for_sort": [],
+            "match_label": "主要用途匹配",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_way_1273082943",
+          "category": "步行区域",
+          "assessment": {
+            "fit": 1,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：步行区域",
+              "按来源类别筛选的候选用途：逛街购物"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [],
+            "unverified": [
+              "具体桌游设施未核实。",
+              "次要偏好“娱乐游乐”未有独立证据。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "walk",
+            "quantity_values_for_sort": [],
+            "match_label": "可考虑的活动方式",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_way_1007137022",
+          "category": "商业区域",
+          "assessment": {
+            "fit": 1,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：商业区域",
+              "按来源类别筛选的候选用途：逛街购物"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [],
+            "unverified": [
+              "具体桌游设施未核实。",
+              "次要偏好“娱乐游乐”未有独立证据。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "shopping",
+            "quantity_values_for_sort": [],
+            "match_label": "可考虑的活动方式",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_way_1009329230",
+          "category": "商业区域",
+          "assessment": {
+            "fit": 1,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：商业区域",
+              "按来源类别筛选的候选用途：逛街购物"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [],
+            "unverified": [
+              "具体桌游设施未核实。",
+              "次要偏好“娱乐游乐”未有独立证据。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "shopping",
+            "quantity_values_for_sort": [],
+            "match_label": "可考虑的活动方式",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_way_1009329231",
+          "category": "商业区域",
+          "assessment": {
+            "fit": 1,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：商业区域",
+              "按来源类别筛选的候选用途：逛街购物"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [],
+            "unverified": [
+              "具体桌游设施未核实。",
+              "次要偏好“娱乐游乐”未有独立证据。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "shopping",
+            "quantity_values_for_sort": [],
+            "match_label": "可考虑的活动方式",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_way_1026259135",
+          "category": "商业区域",
+          "assessment": {
+            "fit": 1,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：商业区域",
+              "按来源类别筛选的候选用途：逛街购物"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [],
+            "unverified": [
+              "具体桌游设施未核实。",
+              "次要偏好“娱乐游乐”未有独立证据。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "shopping",
+            "quantity_values_for_sort": [],
+            "match_label": "可考虑的活动方式",
+            "not_a_human_grade": true
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "date_basketball",
+      "passed": true,
+      "needs_confirmation": false,
+      "results": [
+        {
+          "poi_id": "osm_way_514673567",
+          "category": "运动场",
+          "assessment": {
+            "fit": 1,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：运动场"
+            ],
+            "preference_support": [
+              "来源明确项目：篮球",
+              "类别支持：运动健身"
+            ],
+            "commonsense_inference": [
+              "可考虑一起打球或运动约会，需双方兴趣一致。"
+            ],
+            "unverified": [],
+            "preference_matches": 2,
+            "activity_group": "sport",
+            "quantity_values_for_sort": [],
+            "match_label": "可考虑的活动方式",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_way_891571380",
+          "category": "运动场",
+          "assessment": {
+            "fit": 1,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：运动场"
+            ],
+            "preference_support": [
+              "来源明确项目：篮球",
+              "类别支持：运动健身"
+            ],
+            "commonsense_inference": [
+              "可考虑一起打球或运动约会，需双方兴趣一致。"
+            ],
+            "unverified": [],
+            "preference_matches": 2,
+            "activity_group": "sport",
+            "quantity_values_for_sort": [],
+            "match_label": "可考虑的活动方式",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_node_10556551350",
+          "category": "餐饮店",
+          "assessment": {
+            "fit": 1,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：餐饮店"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [
+              "可考虑一起用餐或喝饮品，是否适合约会取决于双方偏好。"
+            ],
+            "unverified": [
+              "是否包含篮球项目未明确。",
+              "次要偏好“运动健身”未有独立证据。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "food",
+            "quantity_values_for_sort": [],
+            "match_label": "可考虑的活动方式",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_node_10558579609",
+          "category": "餐饮店",
+          "assessment": {
+            "fit": 1,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：餐饮店"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [
+              "可考虑一起用餐或喝饮品，是否适合约会取决于双方偏好。"
+            ],
+            "unverified": [
+              "是否包含篮球项目未明确。",
+              "次要偏好“运动健身”未有独立证据。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "food",
+            "quantity_values_for_sort": [],
+            "match_label": "可考虑的活动方式",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_node_10591363706",
+          "category": "景点",
+          "assessment": {
+            "fit": 1,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：景点"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [
+              "可考虑一起散步或观赏，是否适合约会取决于双方偏好。"
+            ],
+            "unverified": [
+              "是否包含篮球项目未明确。",
+              "次要偏好“运动健身”未有独立证据。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "景点",
+            "quantity_values_for_sort": [],
+            "match_label": "可考虑的活动方式",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_node_11578994770",
+          "category": "图书馆",
+          "assessment": {
+            "fit": 1,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：图书馆"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [
+              "可考虑一起阅读，交谈需尊重阅读环境。"
+            ],
+            "unverified": [
+              "是否包含篮球项目未明确。",
+              "次要偏好“运动健身”未有独立证据。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "reading",
+            "quantity_values_for_sort": [],
+            "match_label": "可考虑的活动方式",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_node_11617938336",
+          "category": "图书馆",
+          "assessment": {
+            "fit": 1,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：图书馆"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [
+              "可考虑一起阅读，交谈需尊重阅读环境。"
+            ],
+            "unverified": [
+              "是否包含篮球项目未明确。",
+              "次要偏好“运动健身”未有独立证据。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "reading",
+            "quantity_values_for_sort": [],
+            "match_label": "可考虑的活动方式",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_node_11637753447",
+          "category": "KTV",
+          "assessment": {
+            "fit": 1,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：KTV"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [
+              "可考虑一起唱歌，是否适合约会取决于双方偏好。"
+            ],
+            "unverified": [
+              "是否包含篮球项目未明确。",
+              "次要偏好“运动健身”未有独立证据。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "sing",
+            "quantity_values_for_sort": [],
+            "match_label": "可考虑的活动方式",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_node_11847794502",
+          "category": "景点",
+          "assessment": {
+            "fit": 1,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：景点"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [
+              "可考虑一起散步或观赏，是否适合约会取决于双方偏好。"
+            ],
+            "unverified": [
+              "是否包含篮球项目未明确。",
+              "次要偏好“运动健身”未有独立证据。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "景点",
+            "quantity_values_for_sort": [],
+            "match_label": "可考虑的活动方式",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_node_12132373350",
+          "category": "公园",
+          "assessment": {
+            "fit": 1,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：公园"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [
+              "可考虑一起散步或观赏，是否适合约会取决于双方偏好。"
+            ],
+            "unverified": [
+              "是否包含篮球项目未明确。",
+              "次要偏好“运动健身”未有独立证据。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "green",
+            "quantity_values_for_sort": [],
+            "match_label": "可考虑的活动方式",
+            "not_a_human_grade": true
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "sing",
+      "passed": true,
+      "needs_confirmation": false,
+      "results": [
+        {
+          "poi_id": "osm_node_11637753447",
+          "category": "KTV",
+          "assessment": {
+            "fit": 2,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：KTV",
+              "按来源类别筛选的候选用途：唱歌娱乐"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [],
+            "unverified": [],
+            "preference_matches": 0,
+            "activity_group": "sing",
+            "quantity_values_for_sort": [],
+            "match_label": "主要用途匹配",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_node_12142822612",
+          "category": "KTV",
+          "assessment": {
+            "fit": 2,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：KTV",
+              "按来源类别筛选的候选用途：唱歌娱乐"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [],
+            "unverified": [],
+            "preference_matches": 0,
+            "activity_group": "sing",
+            "quantity_values_for_sort": [],
+            "match_label": "主要用途匹配",
+            "not_a_human_grade": true
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "required_basketball",
+      "passed": true,
+      "needs_confirmation": false,
+      "results": [
+        {
+          "poi_id": "osm_way_514673567",
+          "category": "运动场",
+          "assessment": {
+            "fit": 2,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：运动场",
+              "按来源类别筛选的候选用途：运动健身"
+            ],
+            "preference_support": [
+              "来源明确项目：篮球"
+            ],
+            "commonsense_inference": [],
+            "unverified": [],
+            "preference_matches": 1,
+            "activity_group": "sport",
+            "quantity_values_for_sort": [],
+            "match_label": "主要用途匹配",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_way_891571380",
+          "category": "运动场",
+          "assessment": {
+            "fit": 2,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：运动场",
+              "按来源类别筛选的候选用途：运动健身"
+            ],
+            "preference_support": [
+              "来源明确项目：篮球"
+            ],
+            "commonsense_inference": [],
+            "unverified": [],
+            "preference_matches": 1,
+            "activity_group": "sport",
+            "quantity_values_for_sort": [],
+            "match_label": "主要用途匹配",
+            "not_a_human_grade": true
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "exclude_park",
+      "passed": true,
+      "needs_confirmation": false,
+      "results": [
+        {
+          "poi_id": "osm_way_514673567",
+          "category": "运动场",
+          "assessment": {
+            "fit": 2,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：运动场",
+              "按来源类别筛选的候选用途：运动健身"
+            ],
+            "preference_support": [
+              "来源明确项目：篮球"
+            ],
+            "commonsense_inference": [],
+            "unverified": [],
+            "preference_matches": 1,
+            "activity_group": "sport",
+            "quantity_values_for_sort": [],
+            "match_label": "主要用途匹配",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_way_891571380",
+          "category": "运动场",
+          "assessment": {
+            "fit": 2,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：运动场",
+              "按来源类别筛选的候选用途：运动健身"
+            ],
+            "preference_support": [
+              "来源明确项目：篮球"
+            ],
+            "commonsense_inference": [],
+            "unverified": [],
+            "preference_matches": 1,
+            "activity_group": "sport",
+            "quantity_values_for_sort": [],
+            "match_label": "主要用途匹配",
+            "not_a_human_grade": true
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "park_with_basketball",
+      "passed": true,
+      "needs_confirmation": false,
+      "results": [
+        {
+          "poi_id": "osm_relation_11867625",
+          "category": "公园",
+          "assessment": {
+            "fit": 2,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：公园",
+              "按来源类别筛选的候选用途：园林绿地"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [],
+            "unverified": [
+              "是否包含篮球项目未明确。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "green",
+            "quantity_values_for_sort": [],
+            "match_label": "主要用途匹配",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_way_1008977206",
+          "category": "公园",
+          "assessment": {
+            "fit": 2,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：公园",
+              "按来源类别筛选的候选用途：园林绿地"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [],
+            "unverified": [
+              "是否包含篮球项目未明确。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "green",
+            "quantity_values_for_sort": [],
+            "match_label": "主要用途匹配",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_way_1283326214",
+          "category": "公园",
+          "assessment": {
+            "fit": 2,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：公园",
+              "按来源类别筛选的候选用途：园林绿地"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [],
+            "unverified": [
+              "是否包含篮球项目未明确。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "green",
+            "quantity_values_for_sort": [],
+            "match_label": "主要用途匹配",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_way_848331750",
+          "category": "公园",
+          "assessment": {
+            "fit": 2,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：公园",
+              "按来源类别筛选的候选用途：园林绿地"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [],
+            "unverified": [
+              "是否包含篮球项目未明确。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "green",
+            "quantity_values_for_sort": [],
+            "match_label": "主要用途匹配",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_way_867525440",
+          "category": "公园",
+          "assessment": {
+            "fit": 2,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：公园",
+              "按来源类别筛选的候选用途：园林绿地"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [],
+            "unverified": [
+              "是否包含篮球项目未明确。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "green",
+            "quantity_values_for_sort": [],
+            "match_label": "主要用途匹配",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_way_870589267",
+          "category": "公园",
+          "assessment": {
+            "fit": 2,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：公园",
+              "按来源类别筛选的候选用途：园林绿地"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [],
+            "unverified": [
+              "是否包含篮球项目未明确。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "green",
+            "quantity_values_for_sort": [],
+            "match_label": "主要用途匹配",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_way_875749659",
+          "category": "公园",
+          "assessment": {
+            "fit": 2,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：公园",
+              "按来源类别筛选的候选用途：园林绿地"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [],
+            "unverified": [
+              "是否包含篮球项目未明确。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "green",
+            "quantity_values_for_sort": [],
+            "match_label": "主要用途匹配",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_way_893003619",
+          "category": "公园",
+          "assessment": {
+            "fit": 2,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：公园",
+              "按来源类别筛选的候选用途：园林绿地"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [],
+            "unverified": [
+              "是否包含篮球项目未明确。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "green",
+            "quantity_values_for_sort": [],
+            "match_label": "主要用途匹配",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_way_900954276",
+          "category": "公园",
+          "assessment": {
+            "fit": 2,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：公园",
+              "按来源类别筛选的候选用途：园林绿地"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [],
+            "unverified": [
+              "是否包含篮球项目未明确。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "green",
+            "quantity_values_for_sort": [],
+            "match_label": "主要用途匹配",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_way_982937385",
+          "category": "公园",
+          "assessment": {
+            "fit": 2,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：公园",
+              "按来源类别筛选的候选用途：园林绿地"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [],
+            "unverified": [
+              "是否包含篮球项目未明确。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "green",
+            "quantity_values_for_sort": [],
+            "match_label": "主要用途匹配",
+            "not_a_human_grade": true
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "free_must_clarify",
+      "passed": true,
+      "needs_confirmation": true,
+      "results": []
+    },
+    {
+      "case_id": "nearest_must_clarify",
+      "passed": true,
+      "needs_confirmation": true,
+      "results": []
+    },
+    {
+      "case_id": "numeric_confirmation",
+      "passed": true,
+      "needs_confirmation": true,
+      "results": []
+    },
+    {
+      "case_id": "unknown_purpose",
+      "passed": true,
+      "needs_confirmation": true,
+      "results": []
+    },
+    {
+      "case_id": "contradiction",
+      "passed": true,
+      "needs_confirmation": true,
+      "results": []
+    },
+    {
+      "case_id": "unverified_hard_explicit_relax",
+      "passed": true,
+      "needs_confirmation": false,
+      "results": [
+        {
+          "poi_id": "osm_relation_11867625",
+          "category": "公园",
+          "assessment": {
+            "fit": 2,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：公园",
+              "按来源类别筛选的候选用途：园林绿地"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [],
+            "unverified": [
+              "费用未核实。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "green",
+            "quantity_values_for_sort": [],
+            "match_label": "主要用途匹配",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_way_1008977206",
+          "category": "公园",
+          "assessment": {
+            "fit": 2,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：公园",
+              "按来源类别筛选的候选用途：园林绿地"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [],
+            "unverified": [
+              "费用未核实。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "green",
+            "quantity_values_for_sort": [],
+            "match_label": "主要用途匹配",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_way_1283326214",
+          "category": "公园",
+          "assessment": {
+            "fit": 2,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：公园",
+              "按来源类别筛选的候选用途：园林绿地"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [],
+            "unverified": [
+              "费用未核实。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "green",
+            "quantity_values_for_sort": [],
+            "match_label": "主要用途匹配",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_way_848331750",
+          "category": "公园",
+          "assessment": {
+            "fit": 2,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：公园",
+              "按来源类别筛选的候选用途：园林绿地"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [],
+            "unverified": [
+              "费用未核实。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "green",
+            "quantity_values_for_sort": [],
+            "match_label": "主要用途匹配",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_way_867525440",
+          "category": "公园",
+          "assessment": {
+            "fit": 2,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：公园",
+              "按来源类别筛选的候选用途：园林绿地"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [],
+            "unverified": [
+              "费用未核实。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "green",
+            "quantity_values_for_sort": [],
+            "match_label": "主要用途匹配",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_way_870589267",
+          "category": "公园",
+          "assessment": {
+            "fit": 2,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：公园",
+              "按来源类别筛选的候选用途：园林绿地"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [],
+            "unverified": [
+              "费用未核实。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "green",
+            "quantity_values_for_sort": [],
+            "match_label": "主要用途匹配",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_way_875749659",
+          "category": "公园",
+          "assessment": {
+            "fit": 2,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：公园",
+              "按来源类别筛选的候选用途：园林绿地"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [],
+            "unverified": [
+              "费用未核实。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "green",
+            "quantity_values_for_sort": [],
+            "match_label": "主要用途匹配",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_way_893003619",
+          "category": "公园",
+          "assessment": {
+            "fit": 2,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：公园",
+              "按来源类别筛选的候选用途：园林绿地"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [],
+            "unverified": [
+              "费用未核实。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "green",
+            "quantity_values_for_sort": [],
+            "match_label": "主要用途匹配",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_way_900954276",
+          "category": "公园",
+          "assessment": {
+            "fit": 2,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：公园",
+              "按来源类别筛选的候选用途：园林绿地"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [],
+            "unverified": [
+              "费用未核实。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "green",
+            "quantity_values_for_sort": [],
+            "match_label": "主要用途匹配",
+            "not_a_human_grade": true
+          }
+        },
+        {
+          "poi_id": "osm_way_982937385",
+          "category": "公园",
+          "assessment": {
+            "fit": 2,
+            "excluded": false,
+            "primary_support": [
+              "来源类别：公园",
+              "按来源类别筛选的候选用途：园林绿地"
+            ],
+            "preference_support": [],
+            "commonsense_inference": [],
+            "unverified": [
+              "费用未核实。"
+            ],
+            "preference_matches": 0,
+            "activity_group": "green",
+            "quantity_values_for_sort": [],
+            "match_label": "主要用途匹配",
+            "not_a_human_grade": true
+          }
+        }
+      ]
+    }
+  ]
+}

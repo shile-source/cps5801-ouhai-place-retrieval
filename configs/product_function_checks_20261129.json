@@ -1,0 +1,22 @@
+{
+  "scope": "AI-authored functional cases derived from reported defects; not independent relevance labels or accuracy estimates",
+  "corpus_path": "data/clean/open_activity_v1_20261127/poi_candidates.json",
+  "facts_binding": "configs/open_activity_study_binding_20261128.json",
+  "method": "bm25",
+  "cases": [
+    {"id":"reading_not_park","query":"找书屋，希望藏书丰富","allowed":["城市书房","百姓书屋","图书馆","阅读驿站","书房书屋（官方名录）"]},
+    {"id":"green_picnic_partial","query":"希望有绿植园林，优先选择可以野餐的地方","allowed":["公园","绿地","园林","植物园"],"unknown_contains":"野餐"},
+    {"id":"shopping_not_reading","query":"希望有商业街，优先选择可以玩桌游的地方","allowed":["商业区域","购物中心","步行区域","商业街"],"unknown_contains":"桌游"},
+    {"id":"date_basketball","query":"想和对象约会，最好能一起打篮球","first_sport":"basketball","inference_contains":"约会"},
+    {"id":"sing","query":"想和朋友一起唱歌","allowed":["KTV"]},
+    {"id":"required_basketball","query":"只找篮球场","all_sport":"basketball"},
+    {"id":"exclude_park","query":"不要公园，只找篮球场","all_sport":"basketball"},
+    {"id":"park_with_basketball","query":"找有篮球场的公园","allowed":["公园","绿地","园林","植物园"]},
+    {"id":"free_must_clarify","query":"找公园，必须免费","clarify":true},
+    {"id":"nearest_must_clarify","query":"找离我最近的篮球场","clarify":true},
+    {"id":"numeric_confirmation","query":"找书屋，座位至少40","clarify":true},
+    {"id":"unknown_purpose","query":"找个好地方","clarify":true},
+    {"id":"contradiction","query":"想找公园，不要公园","clarify":true},
+    {"id":"unverified_hard_explicit_relax","query":"找公园，必须免费","allow_unverified":true,"allowed":["公园","绿地","园林","植物园"]}
+  ]
+}

@@ -1,3 +1,7 @@
+## Product integration 29 November 2026
+
+The assistant implemented the live product facade, purpose and preference rules, explanations and fourteen source-based functional cases. These checks were developed from feedback and are not independent human relevance labels or a held-out accuracy estimate. A separate product ordering is applied after actual selected-model retrieval; historical rankings and locked human actions remain unchanged. Ordinary-use inferences are explicitly distinguished from source facts and unverified amenities. No human-level general reasoning, new model training or fabricated human participation is claimed.
+
 ## Completed assisted spotcheck 28 November 2026
 
 The participant saved and personally locked all60 final audit decisions:43 grade0,5 grade1,3 grade2 and9 unknown. AI rule suggestions were visible. The assistant explained several examples conversationally during the task, including primary category mismatch and partial support; this assistance is part of the provenance. The actual saved decisions and reasons remain immutable and private, including subjective inferences. The assistant did not submit decisions or lock the task. A separate purpose-first rule revision uses this feedback and therefore has no independent held-out validation on these60. It never replaces the locked suggestions, labels or the other4470 unreviewed pairs with human claims. Aggregate counts alone are public. Earlier pending statements below describe historical preparation checkpoints.

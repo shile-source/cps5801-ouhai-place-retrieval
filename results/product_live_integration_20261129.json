@@ -1,0 +1,28 @@
+{
+  "status": "passed_four_live_cases_and_healthy_idle_release",
+  "new_human_labels": 0,
+  "old_research_ranking_changed": false,
+  "cold_loads": 1,
+  "queries": 4,
+  "load_ms": [
+    60482.00469999574,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "search_ms": [
+    70.33560000127181,
+    18.47700000507757,
+    13.958600000478327,
+    13.505299983080477
+  ],
+  "corpus_sha256": "dcaf5420ef267e1803de46293cb5cda31b4b59d182254f703eaab93a79e6a8eb",
+  "model_processes_exited": true,
+  "c_free_after": 9672085504,
+  "d_free_after": 528942026752,
+  "c_min_free": 9672069120,
+  "maximum_c_decline_bytes": 462848,
+  "resource_samples": 247,
+  "scope": "Four bounded functional integration requests; no independent relevance or performance benchmark",
+  "subsequent_changes": "Exact category-evidence binding and conflict rejection added afterward; CPU regression/replay only, no extra model load"
+}
