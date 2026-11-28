@@ -86,7 +86,7 @@ A separate post-publication 80-pair second-rater audit yields 67/71 exact agreem
 .\Start-Project.ps1 -m experiments.reproduce_review_sensitivity
 ```
 
-The user's private 30 requests are separate from the new public AI-authored 30 engineering requests. Conservative assistant-written rules generated 4,530 development suggestions over the local151 catalogue, including 2,990 unknowns. A fixed two-record-per-query sample forms a 60-pair assisted human spotcheck. The last read-only check found 1/60 saved and an unlocked task. The 4,470 unreviewed pairs never become human labels. The summary command refuses incomplete/unlocked sessions. No unperformed human action or independent authorship is asserted.
+The user's private 30 requests are separate from the new public AI-authored 30 engineering requests. Conservative assistant-written rules generated 4,530 development suggestions over the local151 catalogue, including 2,990 unknowns. A fixed two-record-per-query sample forms a 60-pair assisted human spotcheck. The participant has completed and personally locked all 60: 43 grade 0, 5 grade 1, 3 grade 2 and 9 unknown. The old rules abstained on 39; the participant supplied numeric judgments on 30 of those. Suggestions were visible and several cases received conversational assistant guidance, so this is an assisted descriptive audit, not independent blind truth. See `results/spotcheck_completed_20261128.json`. The 4,470 unreviewed pairs never become human labels. The summary command refuses incomplete/unlocked sessions. No unperformed human action or independent authorship is asserted.
 
 ## Implementation and configuration
 
@@ -113,10 +113,20 @@ No local training, fine-tuning, train/validation optimization or trained checkpo
 
 Synthetic fixtures exist only in tests. A clean source copy verifies frozen data reconstruction, all saved arithmetic and tests using existing dependencies. A prior isolated fresh CPU environment verified the historical CPU workflows; this does not assert a new full GPU installation.
 
-Latest manuscript: [Conference paper](docs/CONFERENCE_PAPER_20261128.md). [Chinese defense notes](docs/DEFENSE_NOTES_ZH_20261128.md). [Submission checklist](docs/submission_checklist_20261126.md). The student must personally read and verify the 15 scholarly references, understand the implementation, check the results and defend the work. Teacher approval, course-platform submission and a particular grade are not asserted.
+Latest manuscript: [Conference paper](docs/CONFERENCE_PAPER_AFTER_SPOTCHECK_20261128.md). [Chinese defense notes](docs/DEFENSE_NOTES_AFTER_SPOTCHECK_ZH_20261128.md). [Submission checklist](docs/submission_checklist_20261126.md). The student must personally read and verify the 15 scholarly references, understand the implementation, check the results and defend the work. Teacher approval, course-platform submission and a particular grade are not asserted.
 
 ## Data, software and AI attribution
 
 OSM attribution: **© OpenStreetMap contributors**, [copyright and attribution](https://www.openstreetmap.org/copyright), [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Raw responses, acquisition requests, evidence and source hashes are included. Follow ODbL obligations for redistribution. Code is licensed separately under `LICENSE`; external software remains under its original terms, including Leaflet BSD-2-Clause.
 
 See `AI_DISCLOSURE.md` and `THIRD_PARTY_NOTICES.md`. Codex/ChatGPT substantially assisted code, study queries, source inspection, tests, documents and slides. Source reading by the assistant does not mean the student read the papers. Credentials, personal applications, participant action logs, private query payloads, caches and model weights are excluded. Photographs, current business status, verified entrances and internal route optimization are outside the demonstrated capability. External street tiles failed in the inspected browser; source cards, markers and external-map links still work when the street background is absent.
+
+## Completed assisted audit and separate revised rules
+
+Reproduce the anonymized completed-audit counts without participant logs:
+
+```powershell
+.\Start-Project.ps1 -m experiments.reproduce_spotcheck_20261128
+```
+
+The 60 original suggestions and the participant's locked decisions remain unchanged. `src/evaluation/purpose_suggestions.py` implements a separate post-feedback development rule version: compare primary use before secondary preferences, retain partial matches, label common-use inferences, and keep unverified facilities/operations separate. It does not modify source-only hard filters, old model rankings or human decisions. The private 4,530 new suggestions do not become human labels. This feedback was used to develop the rules, so this same sample supplies no independent new-rule accuracy score. A 21/21 numeric agreement with the old rules covers only 21 pairs and excludes their 39 abstentions; it is not 100 percent audit accuracy. Some personal judgments use plausible but unverified secondary activities, and are preserved as subjective decisions without promotion to verified facts.

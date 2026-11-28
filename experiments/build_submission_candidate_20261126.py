@@ -23,7 +23,8 @@ EXPERIMENTS=(
     'prepare_user30_spotcheck_20261127.py','prepare_open_activity_20261127.py',
     'fetch_activity_places_20261126.py','prepare_activity_snapshot_20261126.py',
     'summarize_spotcheck_20261127.py','check_residency_repair_20261127.py',
-    'prepare_public_study_20261128.py','run_public_study_20261128.py','reproduce_public_engineering_20261128.py')
+    'prepare_public_study_20261128.py','run_public_study_20261128.py','reproduce_public_engineering_20261128.py',
+    'reproduce_spotcheck_20261128.py')
 BLOCKED_PARTS={'apps','.venv','.cache','.git','__pycache__','labels','queries'}
 TOKEN=re.compile(rb'(?:gh[pousr]_[A-Za-z0-9]{30,}|sk-[A-Za-z0-9]{35,}|-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----)')
 
@@ -78,6 +79,9 @@ def main():
     for name in ('public_engineering_20261128.json','public_engineering_observations_20261128.jsonl','public_engineering_resources_20261128.json'):
         add(ROOT/'results'/name)
     for name in ('PUBLIC_ENGINEERING_20261128.md','CONFERENCE_PAPER_20261128.md','DEFENSE_NOTES_ZH_20261128.md'):
+        add(ROOT/'docs'/name)
+    add(ROOT/'results/spotcheck_completed_20261128.json')
+    for name in ('CONFERENCE_PAPER_AFTER_SPOTCHECK_20261128.md','DEFENSE_NOTES_AFTER_SPOTCHECK_ZH_20261128.md'):
         add(ROOT/'docs'/name)
     for name in ('pilot_metric_inputs.json','three_method_function.json','sampled_agreement_summary.json','keyword_supplement_v1_20261126.json','bge_supplement_v1_20261126.json','post_review_sensitivity_v1_20261126.json'):add(ROOT/'results'/name)
     for name in ('submission_checklist_20261126.md','second_rater_20261125.md','FINAL_REPORT_20261126.md','DEMO_GUIDE_ZH.md','REVIEW_AND_AUDIT_20261126.md'):

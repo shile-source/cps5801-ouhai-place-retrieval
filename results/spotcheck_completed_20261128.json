@@ -1,0 +1,61 @@
+{
+  "purpose": "descriptive_AI_visible_human_spotcheck_NOT_independent_effectiveness",
+  "human_decision_count": 60,
+  "human_unknown_count": 9,
+  "ai_unknown_in_sample": 39,
+  "both_numeric_count": 21,
+  "numeric_exact_count": 21,
+  "numeric_exact_fraction": 1.0,
+  "transition_counts_ai_to_human": {
+    "0": {
+      "0": 20,
+      "1": 0,
+      "2": 0,
+      "unknown": 0
+    },
+    "1": {
+      "0": 0,
+      "1": 1,
+      "2": 0,
+      "unknown": 0
+    },
+    "2": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unknown": 0
+    },
+    "unknown": {
+      "0": 23,
+      "1": 4,
+      "2": 3,
+      "unknown": 9
+    }
+  },
+  "numeric_denominator_excludes_either_unknown": true,
+  "unreviewed_suggestions_promoted_to_human_labels": 0,
+  "full_corpus_relevance_metrics": null,
+  "status": "60_actual_human_decisions_personally_locked",
+  "human_grade_counts": {
+    "0": 43,
+    "unknown": 9,
+    "2": 3,
+    "1": 5
+  },
+  "old_suggestion_grade_counts": {
+    "0": 20,
+    "unknown": 39,
+    "1": 1
+  },
+  "old_ai_unknown_now_human_numeric": 30,
+  "human_input_sha256": "63ecb3bbda464d4c5eb8a5575f1faeef1f8a66e97451981267f4977aca053924",
+  "original_packet_sha256": "b946ba247a763d9cdbbd2d1578456b150c0269cd9ad2e202e749e08ba930da5b",
+  "sampling": "two uniform records per query; fixed60; AI suggestions visible",
+  "assistant_conversational_guidance_on_some_cases": true,
+  "independently_blind": false,
+  "participant_names_reasons_or_queries_published": false,
+  "new_rules_use_this_feedback": true,
+  "new_rules_independent_test_accuracy": null,
+  "unreviewed_pairs_remaining": 4470,
+  "interpretation": "Describes this AI-visible sample under participant judgments; not an estimate of whole-batch accuracy or independent model relevance. Unknown-to-numeric changes also reflect the broader purpose-based rubric."
+}
