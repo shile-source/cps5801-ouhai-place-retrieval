@@ -4,6 +4,8 @@ A Chinese place-search prototype with keyword overlap, BM25, multilingual MPNet 
 
 Repository: [shile-source/cps5801-ouhai-place-retrieval](https://github.com/shile-source/cps5801-ouhai-place-retrieval).
 
+For the public-code/reproducibility assignment, see the [requirement-to-file map and submission guide](docs/CODE_SUBMISSION_20261130.md). It identifies the installation, data, configuration, inference, evaluation and result paths, including explicit reproduction limits. The repository URL above is the submission URL; localhost demo addresses are not public submission links.
+
 ## Purpose-aware product update on 29 November 2026
 
 The new product entry combines the selected live retriever with a separate, inspectable purpose layer: primary activity, secondary preferences, exclusions and confirmation of unsupported mandatory conditions. The backend ranks the full eligible small corpus; the product removes primary nonmatches and orders remaining records by purpose fit, documented preferences, relative recorded quantities where requested, then retrieval rank. Each card distinguishes source evidence, ordinary-use inference and unknown details. Parks can match greenery without proving picnic permission, and a shared sports date is an explicit possible activity rather than an asserted source fact. This is domain rules plus pretrained semantic retrieval, **not a general reasoning language model**. Product ordering never replaces frozen research rankings, human judgments or old metrics.

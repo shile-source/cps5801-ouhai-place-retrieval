@@ -84,6 +84,7 @@ def main():
     add(ROOT/'configs/product_function_checks_20261129.json')
     add(ROOT/'results/product_function_20261129.json')
     add(ROOT/'results/product_live_integration_20261129.json')
+    add(ROOT/'docs/CODE_SUBMISSION_20261130.md')
     for name in ('PRODUCT_INTEGRATION_20261129.md','CONFERENCE_PAPER_PRODUCT_20261129.md','DEFENSE_NOTES_PRODUCT_ZH_20261129.md'):
         add(ROOT/'docs'/name)
     for name in ('CONFERENCE_PAPER_AFTER_SPOTCHECK_20261128.md','DEFENSE_NOTES_AFTER_SPOTCHECK_ZH_20261128.md'):

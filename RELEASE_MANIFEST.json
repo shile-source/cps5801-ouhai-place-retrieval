@@ -8,8 +8,8 @@
     "bytes": 1300
   },
   "README.md": {
-    "sha256": "322e623779f60efbe16c05ce74ddcd239634f16b937f9ce466fe5eba7873b993",
-    "bytes": 16826
+    "sha256": "8fb8ae7d25785bec65105eb52fad97313af728355ab0c8ab19e4ef7c96506c39",
+    "bytes": 17206
   },
   "Start-Adjudication.ps1": {
     "sha256": "16f726e8c97c89d7868b85bcf4654a618f8defd3b2652232b0b6b47a3352f6d9",
@@ -179,6 +179,10 @@
     "sha256": "90efae32c8e941f38c2ba72439ae75ee20754761d836e6c1dc32787f0ad7d150",
     "bytes": 7770
   },
+  "docs/CODE_SUBMISSION_20261130.md": {
+    "sha256": "8588e4d6e985cf9e8487fd0f27393f9792545cb2d713a76ce356e223fdaccb4e",
+    "bytes": 5858
+  },
   "docs/CONFERENCE_PAPER_20261127.md": {
     "sha256": "8ada75d179d4c5218d2f151367eb2cc0d2ff109e436d92d69d3bdbb88d3c4487",
     "bytes": 36023
@@ -256,8 +260,8 @@
     "bytes": 1539
   },
   "experiments/build_submission_candidate_20261126.py": {
-    "sha256": "5405f477e9215cc1e7e1ec27715d5e2390844fef9f5d982be07dabcae33c1c29",
-    "bytes": 9042
+    "sha256": "f0a5f9b74c73de9c4b2348cbc3311b5a1c47da7b3e262fe97e727fea6c1ee1b4",
+    "bytes": 9092
   },
   "experiments/check_product_function_20261129.py": {
     "sha256": "a8e699c46b3d061ff674f083c183e73be7ca258aca8410574e6367c585ad80ba",
