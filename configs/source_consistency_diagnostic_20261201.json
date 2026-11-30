@@ -1,0 +1,35 @@
+{
+  "scope": "post_hoc_source_tag_consistency_diagnostic_NOT_human_relevance_or_independent_effectiveness",
+  "selection": "All ten existing AI-authored paraphrase queries F11-F20; no selection by observed method performance",
+  "analysis_declared": "2026-12-01",
+  "corpus_path": "data/clean/open_activity_v1_20261127/poi_candidates.json",
+  "facts_binding": "configs/open_activity_study_binding_20261128.json",
+  "corpus_sha256": "565d6fac88bc11959ae03564a44841a9d60aba49af0b748343dc032c108298b8",
+  "queries_path": "configs/public_functional_queries_20261128.json",
+  "queries_sha256": "fa22a9389a26bfb0a8ab8e534117038ed03566aee50d8b490299f061f49a906d",
+  "observations_path": "results/public_engineering_observations_20261128.jsonl",
+  "observations_sha256": "8f682a8ba6a90cc3b4f50c46ccb82a213220facf8f5afe4abfc93ba472c60274",
+  "top_k": 5,
+  "methods": ["keyword", "bm25", "bge_m3"],
+  "gate": "Retain source-supported results inside the existing top five only; preserve order, do not backfill, do not claim full product rankings",
+  "cases": [
+    {"query_id":"F11","source_categories":["电影院"]},
+    {"query_id":"F12","source_categories":["KTV"]},
+    {"query_id":"F13","source_categories":["运动场","体育中心","体育场"],"sport":"basketball"},
+    {"query_id":"F14","source_categories":["运动场","体育中心","体育场"],"sport":"tennis"},
+    {"query_id":"F15","source_categories":["健身场所"]},
+    {"query_id":"F16","source_categories":["博物馆"]},
+    {"query_id":"F17","source_categories":["公园","绿地","园林","植物园"]},
+    {"query_id":"F18","source_categories":["购物中心"]},
+    {"query_id":"F19","source_categories":["餐饮店"]},
+    {"query_id":"F20","source_categories":["咖啡饮品店"]}
+  ],
+  "limitations": [
+    "Targets are assistant-authored interpretations of source-category requests and were added after the original experiment",
+    "Source tags can be incomplete or incorrect and are not current real-world verification",
+    "Nonmatching source category is not a human relevance grade; missing sport tags remain unknown",
+    "A source gate removes conflicts by definition; output purity alone is not independent evidence of recommendation improvement",
+    "Five repeated timings are not five independent requests; use one stable ranking per query and method",
+    "No new model inference, human judgment, statistical significance or generalization claim"
+  ]
+}

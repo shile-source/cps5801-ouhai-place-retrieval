@@ -1,0 +1,78 @@
+CPS5801 DEFENSE PRACTICE SCRIPT
+
+This is a practice script, not evidence of personal mastery. Rehearse it and explain it in your own words. Timing below targets ten minutes including slide transitions; follow the instructor if a different duration is assigned.
+
+SLIDE 1 (about 25 seconds)
+This project implements natural-language place retrieval for Ouhai. It connects real pretrained embedding models to a source-linked map and a separate purpose layer. I will show what the recorded experiments establish, including a new source-tag diagnostic, and explain which relevance claims remain unsupported. No new model was trained. AI assistance is disclosed in the repository and paper.
+
+Sources: docs/FINAL_CONFERENCE_PAPER_20261201.md
+
+SLIDE 2 (about 35 seconds)
+The main problem is the difference between a plausible text match and evidence for an activity. For a greenery request, a park can be useful even if picnic permission is missing. For a reading-room request, that same park should not fill the results. The application must handle the main purpose before discussing preferences, and explain the missing detail separately.
+
+Sources: src/retrieval/recommendation.py
+
+SLIDE 3 (about 35 seconds)
+The original proposal asked whether multilingual semantic retrieval improves relevance for natural-language preference queries. The independent human evaluation needed for that conclusion is incomplete. The final evidence instead answers narrower engineering questions about lookup, speed, filters and agreement with archived activity tags. I distinguish those outcomes throughout the presentation.
+
+Sources: docs/FINAL_CONFERENCE_PAPER_20261201.md sections 1 and 5
+
+SLIDE 4 (about 40 seconds)
+BM25 supplies a lexical control. Sentence-BERT and multilingual distillation motivate separately encoded text vectors, and BGE-M3 supports multilingual retrieval. BEIR, MTEB, MIRACL and MMTEB show why task and judgment coverage matter. The paper also discusses DPR, SimCSE, Contriever and graded ranking evaluation. Spatial work such as ItiNera, GeoLM and SpaBERT clarifies why text similarity alone cannot verify a destination.
+
+Sources: configs/references_20261127.json; https://aclanthology.org/2024.findings-acl.137/; https://arxiv.org/abs/2104.08663; https://aclanthology.org/2024.emnlp-industry.104/
+
+SLIDE 5 (about 40 seconds)
+The 49-record snapshot belongs to the original human Pilot. The local application has 151 source records and broader activity coverage. The public OSM snapshot has 114 records and supports reconstruction without private data. They are not interchangeable. There are possible duplicate entities, and 37 government-source records remain local because redistribution compatibility is unresolved. Old grades never transfer automatically to new records.
+
+Sources: data/clean/open_activity_v1_20261127/source_manifest.json; docs/FINAL_CONFERENCE_PAPER_20261201.md section 3
+
+SLIDE 6 (about 45 seconds)
+All retrievers use the same name, category, address and description fields. Supported hard filters define one common pool before ranking. The product then uses the full small-corpus ranking to remove main-purpose mismatches and explain soft preferences. Sources, activity inferences and unknown details remain separate. The purpose rules are inspectable and limited, not a general reasoning language model. The historical experimental rankings are unchanged.
+
+Sources: src/demo/server.py; src/retrieval/recommendation.py; src/demo/smart_server.py
+
+SLIDE 7 (about 40 seconds)
+The frozen public experiment compares keyword overlap, BM25 and BGE-M3 on the same 114 records. It uses 30 assistant-authored development requests with five timing repeats per pair. There are 450 measurements, three warm-ups, one cold call and 18 filter checks, giving 472 saved rows. The order seed is 5801. The repeated timings are dependent, and none of these development requests becomes an independent human test.
+
+Sources: configs/public_functional_study_20261128.json; results/public_engineering_observations_20261128.jsonl
+
+SLIDE 8 (about 45 seconds)
+All methods recover ten source-constructed unique names at rank one. This is an easy lookup diagnostic, not real-user accuracy. Warm backend medians are about 0.121, 0.237 and 12.298 milliseconds. BGE loading takes about 40.6 seconds in this recorded run, so first-use responsiveness is dominated by loading. The actual GPU is an RTX 4060 Laptop GPU, and the school A5000 remains untested.
+
+Sources: results/public_engineering_20261128.json
+
+SLIDE 9 (about 45 seconds)
+The new diagnostic uses every one of the ten existing activity paraphrases. It checks the recorded first result against assistant-specified source categories and explicit sport tags. Keyword has support on four queries, BM25 on three and BGE on all ten. These targets were added after the original run. They measure agreement with archived tags, which can be incomplete, and do not establish independent relevance or generalization.
+
+Sources: configs/source_consistency_diagnostic_20261201.json; results/source_consistency_20261201.json
+
+SLIDE 10 (about 45 seconds)
+At five positions per query there are 50 slots per method. Twenty keyword slots, nineteen BM25 slots and thirty-six BGE slots have source support. BGE still has twelve known conflicts and two unknowns. A counterfactual gate on these saved top five removes unsupported entries, but leaves five queries empty for each lexical method. Its purity is true by definition. This is a diagnostic of removal and availability, not a measured ablation of the complete corpus-wide product.
+
+Sources: results/source_consistency_20261201.json
+
+SLIDE 11 (about 45 seconds)
+The film query illustrates poor lexical discrimination in short source profiles. Generic overlap or zero-score ties can place dining records before a cinema. The basketball query shows a different issue: BGE retrieves the two basketball-tagged pitches first, but then includes a skateboard pitch, a tennis court and a stadium with no explicit sport. Similar activities do not guarantee the requested facility. This is why evidence enforcement remains necessary after semantic retrieval.
+
+Sources: results/source_consistency_20261201.json cases F11 and F13
+
+SLIDE 12 (about 45 seconds)
+The original human Pilot uses eight exposed convenience queries, with disclosed assisted corrections. A later author review leaves an unknown on every query, so the frozen complete-judgment rule permits no final relevance comparison. Separately, the participant completed and locked sixty assisted audit decisions. These help identify excessive rule abstention but do not replace thousands of independent judgments. The second-rater audit reports 67 agreements among 71 eligible UI-origin numeric pairs, not full dual annotation.
+
+Sources: results/post_review_sensitivity_v1_20261126.json; results/spotcheck_completed_20261128.json; results/sampled_agreement_summary.json
+
+SLIDE 13 (about 35 seconds)
+The product applies the lessons without rewriting the research labels. For greenery plus picnic, it preserves the known park match and marks picnic permission unknown. A shared sports date is possible when both people enjoy the activity, but it is labeled as a purpose inference. The one-command launcher restores the local app and reuses healthy services. Source cards, approximate map positions and external map links remain distinct from verified entrances or internal navigation.
+
+Sources: Start-App.ps1; src/retrieval/recommendation.py; docs/PRODUCT_INTEGRATION_20261129.md
+
+SLIDE 14 (about 40 seconds)
+The repository provides frozen OSM responses, model hashes, configurations and scripts for the reported arithmetic. New source analysis uses a separate final-paper branch, preserving the submitted code version. All caches remain on D. The runtime retains C and D free-space guards and releases a healthy model after sixty idle seconds. Prior failures remain recorded and cannot be bypassed by a service restart. School A5000 portability and fresh mixed-source reconstruction are still conditional.
+
+Sources: docs/reproducibility_README.md; docs/storage_guard_repair_20261127.md; final-paper-20261201
+
+SLIDE 15 (about 30 seconds)
+The final outcome is an executable AI place-retrieval system and an auditable set of findings. Exact names are easy for all methods. BGE aligns better with the archived targets in these ten activity queries, but still returns sport conflicts and missing information. Evidence gates trade unsupported statements for availability. Independent human effectiveness and operational verification remain future research. These are the limits I would defend rather than claim an unsupported universal winner.
+
+Sources: docs/FINAL_CONFERENCE_PAPER_20261201.md

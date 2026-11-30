@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="240" height="225" preserveAspectRatio="xMinYMin meet" viewBox="0 0 240 225" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="240" height="225"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-225)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="7" y="187" width="226" height="34" style="stroke: rgb(65%,69%,67%); stroke-linecap: butt; stroke-width: 0.65; fill: rgb(95%,96%,95%); fill-rule: evenodd;"/>
+			<text x="71.994" y="208" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(9%,24%,20%); stroke:none;" transform="translate(0,416) scale(1,-1)">Request interpretation</text>
+			<text x="52.7846" y="195" style="font-family: Helvetica; font-size: 8.2px;fill: rgb(9%,24%,20%); stroke:none;" transform="translate(0,390) scale(1,-1)">Primary use, preferences, exclusions</text>
+			<path d="M 120,187 L 120,182 Z" style="stroke: rgb(28%,47%,40%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="117.5 183, 122.5 183, 120 179" style="stroke: rgb(28%,47%,40%); stroke-linecap: butt; stroke-width: 1; fill: rgb(28%,47%,40%); fill-rule: evenodd;"/>
+			<rect x="7" y="145" width="226" height="34" style="stroke: rgb(65%,69%,67%); stroke-linecap: butt; stroke-width: 0.65; fill: rgb(95%,96%,95%); fill-rule: evenodd;"/>
+			<text x="73.49249999999999" y="166" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(9%,24%,20%); stroke:none;" transform="translate(0,332) scale(1,-1)">Common source filter</text>
+			<text x="57.3356" y="153" style="font-family: Helvetica; font-size: 8.2px;fill: rgb(9%,24%,20%); stroke:none;" transform="translate(0,306) scale(1,-1)">Confirm supported hard conditions</text>
+			<path d="M 120,145 L 120,140 Z" style="stroke: rgb(28%,47%,40%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="117.5 141, 122.5 141, 120 137" style="stroke: rgb(28%,47%,40%); stroke-linecap: butt; stroke-width: 1; fill: rgb(28%,47%,40%); fill-rule: evenodd;"/>
+			<rect x="7" y="103" width="226" height="34" style="stroke: rgb(65%,69%,67%); stroke-linecap: butt; stroke-width: 0.65; fill: rgb(95%,96%,95%); fill-rule: evenodd;"/>
+			<text x="82.983" y="124" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(9%,24%,20%); stroke:none;" transform="translate(0,248) scale(1,-1)">Live text retrieval</text>
+			<text x="54.60910000000001" y="111" style="font-family: Helvetica; font-size: 8.2px;fill: rgb(9%,24%,20%); stroke:none;" transform="translate(0,222) scale(1,-1)">Keyword, BM25, MPNet or BGE-M3</text>
+			<path d="M 120,103 L 120,98 Z" style="stroke: rgb(28%,47%,40%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="117.5 99, 122.5 99, 120 95" style="stroke: rgb(28%,47%,40%); stroke-linecap: butt; stroke-width: 1; fill: rgb(28%,47%,40%); fill-rule: evenodd;"/>
+			<rect x="7" y="61" width="226" height="34" style="stroke: rgb(65%,69%,67%); stroke-linecap: butt; stroke-width: 0.65; fill: rgb(95%,96%,95%); fill-rule: evenodd;"/>
+			<text x="83.49600000000001" y="82" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(9%,24%,20%); stroke:none;" transform="translate(0,164) scale(1,-1)">Product ordering</text>
+			<text x="58.47540000000001" y="69" style="font-family: Helvetica; font-size: 8.2px;fill: rgb(9%,24%,20%); stroke:none;" transform="translate(0,138) scale(1,-1)">Purpose fit, preferences, raw rank</text>
+			<path d="M 120,61 L 120,56 Z" style="stroke: rgb(28%,47%,40%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polygon points="117.5 57, 122.5 57, 120 53" style="stroke: rgb(28%,47%,40%); stroke-linecap: butt; stroke-width: 1; fill: rgb(28%,47%,40%); fill-rule: evenodd;"/>
+			<rect x="7" y="19" width="226" height="34" style="stroke: rgb(65%,69%,67%); stroke-linecap: butt; stroke-width: 0.65; fill: rgb(95%,96%,95%); fill-rule: evenodd;"/>
+			<text x="71.229" y="40" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(9%,24%,20%); stroke:none;" transform="translate(0,80) scale(1,-1)">Evidence on each card</text>
+			<text x="57.331500000000005" y="27" style="font-family: Helvetica; font-size: 8.2px;fill: rgb(9%,24%,20%); stroke:none;" transform="translate(0,54) scale(1,-1)">Source facts, inference, unknowns</text>
+		</g>
+	</g>
+</svg>

@@ -4,6 +4,10 @@ A Chinese place-search prototype with keyword overlap, BM25, multilingual MPNet 
 
 Repository: [shile-source/cps5801-ouhai-place-retrieval](https://github.com/shile-source/cps5801-ouhai-place-retrieval).
 
+## Final analysis branch on 1 December 2026
+
+This branch adds the final paper, source-tag error analysis and a single-command launcher. The submitted code on `main` remains commit `389bc5c0cef411534007b3ae88adbf87fa9113d8`. See [final materials and reproduction](docs/FINAL_PROJECT_README_20261201.md). Recompute the new post-hoc diagnostic with `Start-Project.ps1 -m experiments.reproduce_source_consistency_20261201`; it creates no human labels or new model inference. Start the public CPU product with `Start-App.ps1 -Data Public -OpenBrowser` after README installation.
+
 For the public-code/reproducibility assignment, see the [requirement-to-file map and submission guide](docs/CODE_SUBMISSION_20261130.md). It identifies the installation, data, configuration, inference, evaluation and result paths, including explicit reproduction limits. The repository URL above is the submission URL; localhost demo addresses are not public submission links.
 
 ## Purpose-aware product update on 29 November 2026

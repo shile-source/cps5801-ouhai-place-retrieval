@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="240" height="170" preserveAspectRatio="xMinYMin meet" viewBox="0 0 240 170" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="240" height="170"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-170)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="27.47099999999999" y="156" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(9%,24%,20%); stroke:none;" transform="translate(0,312) scale(1,-1)">Archived source status in 50 returned slots</text>
+			<text x="19.935000000000002" y="122" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(9%,24%,20%); stroke:none;" transform="translate(0,244) scale(1,-1)">Keyword</text>
+			<rect x="59" y="116" width="69.19999999999999" height="21" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(28%,47%,40%); fill-rule: evenodd;"/>
+			<text x="89.15199999999999" y="123" style="font-family: Helvetica-Bold; font-size: 8px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,246) scale(1,-1)">20</text>
+			<rect x="128.2" y="116" width="103.80000000000001" height="21" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(65%,69%,67%); fill-rule: evenodd;"/>
+			<text x="175.652" y="123" style="font-family: Helvetica-Bold; font-size: 8px;fill: rgb(9%,24%,20%); stroke:none;" transform="translate(0,246) scale(1,-1)">30</text>
+			<text x="30.798" y="89" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(9%,24%,20%); stroke:none;" transform="translate(0,178) scale(1,-1)">BM25</text>
+			<rect x="59" y="83" width="65.74" height="21" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(28%,47%,40%); fill-rule: evenodd;"/>
+			<text x="87.422" y="90" style="font-family: Helvetica-Bold; font-size: 8px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,180) scale(1,-1)">19</text>
+			<rect x="124.74" y="83" width="107.26" height="21" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(65%,69%,67%); fill-rule: evenodd;"/>
+			<text x="173.922" y="90" style="font-family: Helvetica-Bold; font-size: 8px;fill: rgb(9%,24%,20%); stroke:none;" transform="translate(0,180) scale(1,-1)">31</text>
+			<text x="20.411" y="56" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(9%,24%,20%); stroke:none;" transform="translate(0,112) scale(1,-1)">BGE-M3</text>
+			<rect x="59" y="50" width="124.56" height="21" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(28%,47%,40%); fill-rule: evenodd;"/>
+			<text x="116.832" y="57" style="font-family: Helvetica-Bold; font-size: 8px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,114) scale(1,-1)">36</text>
+			<rect x="183.56" y="50" width="41.52000000000001" height="21" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(65%,69%,67%); fill-rule: evenodd;"/>
+			<text x="199.87199999999999" y="57" style="font-family: Helvetica-Bold; font-size: 8px;fill: rgb(9%,24%,20%); stroke:none;" transform="translate(0,114) scale(1,-1)">12</text>
+			<rect x="225.08" y="50" width="6.9199999999999875" height="21" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(84%,70%,41%); fill-rule: evenodd;"/>
+			<path d="M 59,40 L 232,40 Z" style="stroke: rgb(9%,24%,20%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<path d="M 59,40 L 59,37 Z" style="stroke: rgb(9%,24%,20%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<text x="56.775999999999996" y="27" style="font-family: Helvetica; font-size: 8px;fill: rgb(9%,24%,20%); stroke:none;" transform="translate(0,54) scale(1,-1)">0</text>
+			<path d="M 93.6,40 L 93.6,37 Z" style="stroke: rgb(9%,24%,20%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<text x="89.15199999999999" y="27" style="font-family: Helvetica; font-size: 8px;fill: rgb(9%,24%,20%); stroke:none;" transform="translate(0,54) scale(1,-1)">10</text>
+			<path d="M 128.2,40 L 128.2,37 Z" style="stroke: rgb(9%,24%,20%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<text x="123.75199999999998" y="27" style="font-family: Helvetica; font-size: 8px;fill: rgb(9%,24%,20%); stroke:none;" transform="translate(0,54) scale(1,-1)">20</text>
+			<path d="M 162.8,40 L 162.8,37 Z" style="stroke: rgb(9%,24%,20%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<text x="158.352" y="27" style="font-family: Helvetica; font-size: 8px;fill: rgb(9%,24%,20%); stroke:none;" transform="translate(0,54) scale(1,-1)">30</text>
+			<path d="M 197.4,40 L 197.4,37 Z" style="stroke: rgb(9%,24%,20%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<text x="192.952" y="27" style="font-family: Helvetica; font-size: 8px;fill: rgb(9%,24%,20%); stroke:none;" transform="translate(0,54) scale(1,-1)">40</text>
+			<path d="M 232,40 L 232,37 Z" style="stroke: rgb(9%,24%,20%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<text x="227.552" y="27" style="font-family: Helvetica; font-size: 8px;fill: rgb(9%,24%,20%); stroke:none;" transform="translate(0,54) scale(1,-1)">50</text>
+			<rect x="7" y="6" width="8" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(28%,47%,40%); fill-rule: evenodd;"/>
+			<text x="19" y="6.2" style="font-family: Helvetica; font-size: 8px;fill: rgb(9%,24%,20%); stroke:none;" transform="translate(0,12) scale(1,-1)">Supported</text>
+			<rect x="91" y="6" width="8" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(65%,69%,67%); fill-rule: evenodd;"/>
+			<text x="103" y="6.2" style="font-family: Helvetica; font-size: 8px;fill: rgb(9%,24%,20%); stroke:none;" transform="translate(0,12) scale(1,-1)">Conflict</text>
+			<rect x="168" y="6" width="8" height="8" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(84%,70%,41%); fill-rule: evenodd;"/>
+			<text x="180" y="6.2" style="font-family: Helvetica; font-size: 8px;fill: rgb(9%,24%,20%); stroke:none;" transform="translate(0,12) scale(1,-1)">Unknown</text>
+		</g>
+	</g>
+</svg>

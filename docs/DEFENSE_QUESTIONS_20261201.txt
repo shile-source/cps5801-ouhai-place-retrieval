@@ -1,0 +1,63 @@
+CPS5801 DEFENSE QUESTIONS AND ANSWER PRACTICE
+
+These are practice answers. Read the cited records, understand the implementation and answer in your own words. The text does not certify personal mastery or personal reading.
+
+1. Where is the AI model in this application?
+The selected dense backend uses the fixed BGE-M3 or multilingual MPNet checkpoint to encode the query and the same four place-profile fields. Normalized-vector dot products supply semantic rankings. A separate domain-rule layer handles purposes, exclusions, supported facts and explanations. The model is real pretrained inference, not the external map provider.
+中文：BGE/MPNet负责文本向量相似度，规则负责有限用途和证据说明；高德/百度只是外部地图跳转。
+
+2. Did you train or invent the embedding model?
+No. The project reuses fixed pretrained models. It implements the source pipeline, retrieval integration, interface, evidence handling and evaluation. Original learned weights and model identifiers are attributed, and AI assistance to implementation is disclosed.
+中文：没有本地训练或发明BGE。不能说整个代码都是本人独立手写。
+
+3. Why does the project include 49, 114 and 151 records?
+They are separate snapshots. Forty-nine belongs to the historical evaluated Pilot. The local application uses 151 source records. The public reproducible engineering study uses 114 OSM-only records. The 37 mixed government-source records remain local while redistribution compatibility is unresolved. Source counts do not establish unique verified entities.
+中文：不是拿151套用49的评分，也不是151个都实地核验过的独立地点。
+
+4. Does the new 10/10 BGE finding mean 100 percent recommendation accuracy?
+No. It is a post-hoc source-tag diagnostic over all ten existing assistant-authored activity paraphrases. Each first result matches an assistant-specified archived category or explicit sport target. The criterion is narrower than human relevance, its targets were added after the experiment, and source tags may be incomplete or wrong. There is no independent generalization claim.
+中文：十题首位来源标签支持，不是独立真人准确率100%。不要混用概念。
+
+5. Why can the lexical methods return dining records for a film query?
+The corpus has short, uneven source profiles. Generic Jieba tokens can provide weak discrimination, and the frozen research protocol retains zero-overlap records with deterministic source-ID ties. Those choices explain potential failure mechanisms. The preserved results are not retuned after inspection.
+中文：泛词、零分保留及固定ID打平可能造成不合用途的结果，不能为了成绩偷偷重调旧排名。
+
+6. Why does BGE retrieve a tennis court for basketball?
+Dense similarity can identify a related activity family without enforcing the exact facility. In F13 it finds the two basketball-tagged pitches first, followed by a skateboard pitch, tennis and a stadium with unknown sport. Explicit tag checks separate supported basketball from known conflict and unknown evidence.
+中文：语义相近不等于具体设施满足；篮球必须有篮球标签才算来源明确支持。
+
+7. Does a perfect source gate prove the proposed method improves relevance?
+No. A gate retaining only supported tags is pure by definition. The meaningful diagnostic includes availability: filtering the preserved top five leaves five keyword and five BM25 queries empty, while BGE retains a candidate for all ten. This analysis performs no backfill and is not a measured ablation of the complete corpus-wide product.
+中文：过滤后都满足规则是定义结果，不能用它证明效果提升。需要同时看空结果和输出数量。
+
+8. Why is there no final reviewed nDCG or relevance confidence interval?
+The frozen rule excludes a query with any unknown candidate grade. After actual author review, all eight historical queries contain unknowns. None is eligible for a final effectiveness comparison. Inventing grades or changing the rule after observing model ranks would invalidate that comparison.
+中文：不是程序不会算，而是标签条件不满足，不能编造最终指标或置信区间。
+
+9. What does the 94.4 percent agreement value mean?
+It is 67 exact agreements among 71 paired numeric decisions whose first-rater entry is UI-origin, from a fixed post-publication 80-pair sample. The linear weighted kappa is 0.8754385965. Pairs containing an unknown are excluded. It is sampled consistency, not full independent dual annotation or retrieval accuracy.
+中文：分母是71而不是80；一致性不等于模型准确率。
+
+10. What did the 60-pair audit add?
+The participant personally saved and locked all sixty: 43 zero, five partial, three high and nine unknown. Thirty of the old rules' 39 abstentions received a numeric participant judgment. Suggestions were visible and some cases had conversational assistance. This identifies over-abstention and motivates purpose-first handling, but provides no independent accuracy estimate for rules designed from that feedback. The other 4,470 pairs are not human labels.
+中文：完成的是辅助抽查，不能声称几千条都是真人评的。
+
+11. Why can a park be a partial picnic match but not a reading-room match?
+The principal purpose determines whether a source category is a candidate. A park supports greenery by category, while permission and facilities for picnicking remain unverified. A reading-room request has a different principal category, so the park should be removed. Secondary unknowns should not erase a clear principal-purpose match or mismatch.
+中文：先看主要目的，次要属性分别说明，不再把整条永远判成资料不足。
+
+12. Why does the first AI search take tens of seconds?
+The fixed model loads on demand. In the public run, the cold worker load took 40.585 seconds and warm backend median search took 12.298 milliseconds. These measurements have different boundaries. A healthy model releases after sixty idle seconds, so the next explicit request can incur another cold start. Failure stops persist without automatic retry.
+中文：冷启动和热查询不同。不能只报12毫秒就说首次搜索也是12毫秒。
+
+13. Is the map a navigation system or a source-location display?
+It displays OSM source nodes and explicitly marked bounding-box centres, with linked source details and external map handoff. Approximate area centres are not verified entrances. It does not implement internal routing, current-business verification or a photograph collection. External street tiles depend on network availability.
+中文：有地图展示与外部导航入口，不能说已自己实现完整路线规划或实景照片库。
+
+14. What can someone reproduce from the public repository?
+They can rebuild the public OSM snapshot, recompute the 472-row engineering summaries, reproduce the post-hoc source diagnostic and anonymized audit arithmetic, and run the CPU app. Model identifiers and an explicit bounded GPU path are provided. Original mixed-corpus inference and school A5000 portability remain conditional. The submitted main commit is preserved; later material uses final-paper-20261201.
+中文：公开数据和算术确实可复现，原混合路径与学校GPU没有冒称都已全新验证。
+
+15. What remains limited, and what would a stronger study need?
+Independent query authorship, genuine independent relevance judgments, current source verification, entity deduplication and a frozen evaluation protocol would be needed before a general effectiveness claim. The completed system and source diagnostic provide bounded engineering evidence. They do not substitute for those observations. I must also personally verify references and understand the code before defending it.
+中文：研究限制要直接说，不靠包装掩盖。本人阅读、理解和现场答辩不能由AI代为认证。

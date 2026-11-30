@@ -1,3 +1,7 @@
+## Final analysis and materials 1 December 2026
+
+The assistant added the source-tag target rules for every existing activity paraphrase F11-F20 after the original public experiment. Targets are assistant interpretations of archived category/sport requirements, not independently collected human relevance. The deterministic diagnostic deduplicates five identical ranking repeats, counts source support/conflict/unknown and applies a no-backfill counterfactual top-five gate. It produces no new model inference or human actions. The gate's purity follows its definition and is not independent proof of recommendation improvement. Final paper, figures, defense charts, practice script, question guide and convenience launcher received substantial AI assistance. Student personal source reading and mastery remain unverified. The submitted code commit is preserved and later work is released on a separate analysis branch.
+
 ## Product integration 29 November 2026
 
 The assistant implemented the live product facade, purpose and preference rules, explanations and fourteen source-based functional cases. These checks were developed from feedback and are not independent human relevance labels or a held-out accuracy estimate. A separate product ordering is applied after actual selected-model retrieval; historical rankings and locked human actions remain unchanged. Ordinary-use inferences are explicitly distinguished from source facts and unverified amenities. No human-level general reasoning, new model training or fabricated human participation is claimed.

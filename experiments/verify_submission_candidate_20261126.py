@@ -37,6 +37,7 @@ def main():
            ('public_engineering',['-m','experiments.reproduce_public_engineering_20261128']),
            ('completed_spotcheck',['-m','experiments.reproduce_spotcheck_20261128']),
            ('purpose_recommendation',['-m','experiments.check_product_function_20261129']),
+           ('source_consistency',['-m','experiments.reproduce_source_consistency_20261201']),
            ('bm25',['-m','experiments.run_retrieval_snapshot','--method','bm25','--query','公园']),
            ('keyword',['-m','experiments.run_retrieval_snapshot','--method','keyword','--query','公园']),
            ('repackage',['-m','experiments.build_submission_candidate_20261126'])]
