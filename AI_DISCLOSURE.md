@@ -1,3 +1,7 @@
+## External evaluation supplement, 3 December 2026
+
+AI assistance covered public dataset discovery, experiment and metric code, analysis, PPT editing and practice explanations. POINTREC human judgments are reused from its authors, not generated or collected by this project. Actual one-load BGE computation and 120 saved rankings support the reported numbers. No local participant ratings were added or changed. The external English judged-pool results are not independent local Chinese effectiveness evidence. The paper has not yet been rewritten.
+
 ## Final analysis and materials 1 December 2026
 
 The assistant added the source-tag target rules for every existing activity paraphrase F11-F20 after the original public experiment. Targets are assistant interpretations of archived category/sport requirements, not independently collected human relevance. The deterministic diagnostic deduplicates five identical ranking repeats, counts source support/conflict/unknown and applies a no-backfill counterfactual top-five gate. It produces no new model inference or human actions. The gate's purity follows its definition and is not independent proof of recommendation improvement. Final paper, figures, defense charts, practice script, question guide and convenience launcher received substantial AI assistance. Student personal source reading and mastery remain unverified. The submitted code commit is preserved and later work is released on a separate analysis branch.

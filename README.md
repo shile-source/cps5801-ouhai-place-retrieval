@@ -1,3 +1,7 @@
+# Evaluation supplement — 3 December 2026
+
+This branch adds an actual external POINTREC judged-POI ranking experiment, using published human labels: 40 English requests, 1,667 POIs, 1,840 judged pairs. Mean nDCG@5 is 0.548 / 0.559 / 0.670 for keyword / BM25 / BGE-M3. This does not establish local Chinese Ouhai effectiveness. See [design, results and reproduction](docs/EVALUATION_SUPPLEMENT_20261203.md). The submitted main commit and prior analysis branch are preserved; this is a later supplement, not an LMS resubmission.
+
 # Evidence aware AI place retrieval in Ouhai
 
 A Chinese place-search prototype with keyword overlap, BM25, multilingual MPNet and BGE-M3. The application connects natural-language requests to ranked source records, source details, map markers and external map handoff. It reuses fixed pretrained models; no new model was trained.

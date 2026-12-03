@@ -1,15 +1,15 @@
 {
   "AI_DISCLOSURE.md": {
-    "sha256": "8debb761b242f4a2fe9cf4c61e268a893109679e1302053bcd55a714586e6783",
-    "bytes": 9181
+    "sha256": "40b20b42fe0e06913c55ce0f38243cb2ec324ccd20801871e3b502046a410771",
+    "bytes": 9735
   },
   "LICENSE": {
     "sha256": "a56c24a1ef7bc8e85bc458bc03acdb3f0ef159aecfc66590624c9080d1f7bf0d",
     "bytes": 1300
   },
   "README.md": {
-    "sha256": "2677ccbb877232d15cfdd93a175fcab0aecace18a80d4a20d1eca4a4ca1db464",
-    "bytes": 17785
+    "sha256": "bdd827f5ee4c3e622f9342722fb32ed1304fb33cfa26b47449d5269b3665b256",
+    "bytes": 18319
   },
   "Start-Adjudication.ps1": {
     "sha256": "16f726e8c97c89d7868b85bcf4654a618f8defd3b2652232b0b6b47a3352f6d9",
@@ -986,5 +986,49 @@
   ".gitignore": {
     "sha256": "c1166ff3c1b1b9f8bbd45c92543d226314545a6480ce142f39991f79115e77fd",
     "bytes": 127
+  },
+  "src/evaluation/external_poi.py": {
+    "sha256": "47bd746eaecc7597dbf9df10fd9a8f55fa34f8f82fe7c65e051bf762692d2019",
+    "bytes": 2227
+  },
+  "tests/test_external_poi_metrics.py": {
+    "sha256": "7c746ad9866b80e9f3caaa9d29ab1d3cbdf924f89f2f17ed075033cef41621e7",
+    "bytes": 1205
+  },
+  "experiments/download_pointrec_20261203.py": {
+    "sha256": "b5349d1f32d785e7380d66b4a1768b535a77ced3beede42267f18064810c68ce",
+    "bytes": 3144
+  },
+  "experiments/prepare_pointrec_20261203.py": {
+    "sha256": "1899c3321b90ee13bec2cb914557bdd5b209ad9020d5715722c710826943ec19",
+    "bytes": 9357
+  },
+  "experiments/run_pointrec_20261203.py": {
+    "sha256": "76a59f674fa2f16f62c1eaebe710692c5b4c7899701341cfcfb28a73011a046f",
+    "bytes": 8549
+  },
+  "experiments/audit_pointrec_20261203.py": {
+    "sha256": "0e8e1084f47bd3facc628babcb2583a0f38577a512a1e5e16693cd737ce5cfaf",
+    "bytes": 3990
+  },
+  "experiments/reproduce_pointrec_20261203.py": {
+    "sha256": "7496e8ef52512f58c6be17a41cdbee770ac9aa65ca7ea6d6a63285ab020117d1",
+    "bytes": 2535
+  },
+  "docs/EVALUATION_SUPPLEMENT_20261203.md": {
+    "sha256": "770fc9eaefc1b47f05db5dd96132e2178a88641e3ade01f5be159709cda48442",
+    "bytes": 8079
+  },
+  "configs/pointrec_external_20261203.json": {
+    "sha256": "a081417d5d7df293b021832ace2ef6672dabf605f74c71f2cd1a543c7e474a1f",
+    "bytes": 4272
+  },
+  "results/pointrec_summary_20261203.json": {
+    "sha256": "4dabb53b9dcac34674beef1d79222dd47c802d7ce20541f09982ab2fc905bd1c",
+    "bytes": 11472
+  },
+  "results/pointrec_observations_20261203.jsonl": {
+    "sha256": "d6ebf6876927b6a225d81d2e960e112120c58e0b33aaeae0d6b6f529ecd233cf",
+    "bytes": 164704
   }
 }

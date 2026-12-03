@@ -1,0 +1,395 @@
+{
+  "scope": "external_English_POI_judged_pool_ranking_NOT_Ouhai_Chinese_effectiveness",
+  "protocol_sha256": "a081417d5d7df293b021832ace2ef6672dabf605f74c71f2cd1a543c7e474a1f",
+  "new_human_labels": 0,
+  "query_count": 40,
+  "distinct_source_requests": 33,
+  "summary": {
+    "ndcg_at_5": {
+      "query_ids": [
+        "0027-000-AL",
+        "0053-000-NL",
+        "0076-000-AE",
+        "0020-000-RF",
+        "0010-000-AL",
+        "0018-000-RF",
+        "0031-002-RF",
+        "0001-003-AE",
+        "0032-009-AE",
+        "0069-000-NL",
+        "0082-000-AL",
+        "0055-000-RF",
+        "0032-012-AE",
+        "0028-002-RF",
+        "0001-002-AE",
+        "0034-000-AL",
+        "0030-000-RF",
+        "0014-002-RF",
+        "0038-000-NL",
+        "0066-000-NL",
+        "0081-000-AL",
+        "0022-000-AL",
+        "0074-000-NL",
+        "0029-000-RF",
+        "0032-013-RF",
+        "0017-000-NL",
+        "0001-004-AE",
+        "0067-000-NL",
+        "0008-000-RF",
+        "0075-000-NL",
+        "0028-001-AL",
+        "0003-000-AL",
+        "0031-001-NL",
+        "0042-000-RF",
+        "0002-002-AL",
+        "0056-000-AL",
+        "0061-000-AE",
+        "0059-000-AE",
+        "0002-001-AL",
+        "0078-000-AE"
+      ],
+      "n": 40,
+      "means": {
+        "keyword": 0.5479968021664553,
+        "bm25": 0.559009643388808,
+        "bge_m3": 0.6702512158486069
+      }
+    },
+    "precision_at_3": {
+      "query_ids": [
+        "0027-000-AL",
+        "0053-000-NL",
+        "0076-000-AE",
+        "0020-000-RF",
+        "0010-000-AL",
+        "0018-000-RF",
+        "0031-002-RF",
+        "0001-003-AE",
+        "0032-009-AE",
+        "0069-000-NL",
+        "0082-000-AL",
+        "0055-000-RF",
+        "0032-012-AE",
+        "0028-002-RF",
+        "0001-002-AE",
+        "0034-000-AL",
+        "0030-000-RF",
+        "0014-002-RF",
+        "0038-000-NL",
+        "0066-000-NL",
+        "0081-000-AL",
+        "0022-000-AL",
+        "0074-000-NL",
+        "0029-000-RF",
+        "0032-013-RF",
+        "0017-000-NL",
+        "0001-004-AE",
+        "0067-000-NL",
+        "0008-000-RF",
+        "0075-000-NL",
+        "0028-001-AL",
+        "0003-000-AL",
+        "0031-001-NL",
+        "0042-000-RF",
+        "0002-002-AL",
+        "0056-000-AL",
+        "0061-000-AE",
+        "0059-000-AE",
+        "0002-001-AL",
+        "0078-000-AE"
+      ],
+      "n": 40,
+      "means": {
+        "keyword": 0.2583333333333333,
+        "bm25": 0.24166666666666664,
+        "bge_m3": 0.29166666666666663
+      }
+    },
+    "mrr_judged_pool": {
+      "query_ids": [
+        "0027-000-AL",
+        "0053-000-NL",
+        "0076-000-AE",
+        "0020-000-RF",
+        "0010-000-AL",
+        "0018-000-RF",
+        "0031-002-RF",
+        "0001-003-AE",
+        "0032-009-AE",
+        "0069-000-NL",
+        "0082-000-AL",
+        "0055-000-RF",
+        "0032-012-AE",
+        "0028-002-RF",
+        "0001-002-AE",
+        "0034-000-AL",
+        "0030-000-RF",
+        "0014-002-RF",
+        "0038-000-NL",
+        "0066-000-NL",
+        "0081-000-AL",
+        "0022-000-AL",
+        "0074-000-NL",
+        "0029-000-RF",
+        "0032-013-RF",
+        "0017-000-NL",
+        "0001-004-AE",
+        "0067-000-NL",
+        "0008-000-RF",
+        "0075-000-NL",
+        "0028-001-AL",
+        "0003-000-AL",
+        "0031-001-NL",
+        "0042-000-RF",
+        "0002-002-AL",
+        "0056-000-AL",
+        "0061-000-AE",
+        "0059-000-AE",
+        "0002-001-AL",
+        "0078-000-AE"
+      ],
+      "n": 40,
+      "means": {
+        "keyword": 0.4210169788414673,
+        "bm25": 0.45755110518983516,
+        "bge_m3": 0.4683941405816406
+      }
+    },
+    "recall_at_5_judged_pool": {
+      "query_ids": [
+        "0027-000-AL",
+        "0053-000-NL",
+        "0076-000-AE",
+        "0020-000-RF",
+        "0010-000-AL",
+        "0018-000-RF",
+        "0031-002-RF",
+        "0001-003-AE",
+        "0032-009-AE",
+        "0069-000-NL",
+        "0082-000-AL",
+        "0055-000-RF",
+        "0032-012-AE",
+        "0028-002-RF",
+        "0001-002-AE",
+        "0034-000-AL",
+        "0030-000-RF",
+        "0014-002-RF",
+        "0038-000-NL",
+        "0066-000-NL",
+        "0081-000-AL",
+        "0074-000-NL",
+        "0029-000-RF",
+        "0032-013-RF",
+        "0017-000-NL",
+        "0001-004-AE",
+        "0067-000-NL",
+        "0008-000-RF",
+        "0075-000-NL",
+        "0028-001-AL",
+        "0003-000-AL",
+        "0031-001-NL",
+        "0042-000-RF",
+        "0002-002-AL",
+        "0056-000-AL",
+        "0061-000-AE",
+        "0059-000-AE",
+        "0002-001-AL",
+        "0078-000-AE"
+      ],
+      "n": 39,
+      "means": {
+        "keyword": 0.10377412306145338,
+        "bm25": 0.15020142836884917,
+        "bge_m3": 0.18245706030714365
+      }
+    }
+  },
+  "paired_cluster_bootstrap": {
+    "keyword__minus__bm25": {
+      "ndcg_at_5": {
+        "mean_difference": -0.01101284122235265,
+        "ci95": [
+          -0.049467126881578005,
+          0.02827972162524183
+        ],
+        "groups": 33,
+        "repeats": 10000,
+        "seed": 5801,
+        "scope": "exploratory paired source-request-cluster bootstrap; not proof of local Chinese effectiveness"
+      },
+      "precision_at_3": {
+        "mean_difference": 0.016666666666666666,
+        "ci95": [
+          -0.03508771929824561,
+          0.06666666666666667
+        ],
+        "groups": 33,
+        "repeats": 10000,
+        "seed": 5801,
+        "scope": "exploratory paired source-request-cluster bootstrap; not proof of local Chinese effectiveness"
+      },
+      "mrr_judged_pool": {
+        "mean_difference": -0.036534126348367835,
+        "ci95": [
+          -0.13602903042127704,
+          0.05867720171125744
+        ],
+        "groups": 33,
+        "repeats": 10000,
+        "seed": 5801,
+        "scope": "exploratory paired source-request-cluster bootstrap; not proof of local Chinese effectiveness"
+      },
+      "recall_at_5_judged_pool": {
+        "mean_difference": -0.046427305307395805,
+        "ci95": [
+          -0.08980966788629327,
+          -0.007842747082345362
+        ],
+        "groups": 32,
+        "repeats": 10000,
+        "seed": 5801,
+        "scope": "exploratory paired source-request-cluster bootstrap; not proof of local Chinese effectiveness"
+      }
+    },
+    "keyword__minus__bge_m3": {
+      "ndcg_at_5": {
+        "mean_difference": -0.12225441368215159,
+        "ci95": [
+          -0.19318668070419556,
+          -0.05516808366872081
+        ],
+        "groups": 33,
+        "repeats": 10000,
+        "seed": 5801,
+        "scope": "exploratory paired source-request-cluster bootstrap; not proof of local Chinese effectiveness"
+      },
+      "precision_at_3": {
+        "mean_difference": -0.03333333333333333,
+        "ci95": [
+          -0.12962962962962962,
+          0.0606060606060606
+        ],
+        "groups": 33,
+        "repeats": 10000,
+        "seed": 5801,
+        "scope": "exploratory paired source-request-cluster bootstrap; not proof of local Chinese effectiveness"
+      },
+      "mrr_judged_pool": {
+        "mean_difference": -0.04737716174017326,
+        "ci95": [
+          -0.15998199181703018,
+          0.05414880190615484
+        ],
+        "groups": 33,
+        "repeats": 10000,
+        "seed": 5801,
+        "scope": "exploratory paired source-request-cluster bootstrap; not proof of local Chinese effectiveness"
+      },
+      "recall_at_5_judged_pool": {
+        "mean_difference": -0.07868293724569028,
+        "ci95": [
+          -0.17044462810920363,
+          -0.011198166298785497
+        ],
+        "groups": 32,
+        "repeats": 10000,
+        "seed": 5801,
+        "scope": "exploratory paired source-request-cluster bootstrap; not proof of local Chinese effectiveness"
+      }
+    },
+    "bm25__minus__bge_m3": {
+      "ndcg_at_5": {
+        "mean_difference": -0.11124157245979895,
+        "ci95": [
+          -0.17106022655705966,
+          -0.05750287678244516
+        ],
+        "groups": 33,
+        "repeats": 10000,
+        "seed": 5801,
+        "scope": "exploratory paired source-request-cluster bootstrap; not proof of local Chinese effectiveness"
+      },
+      "precision_at_3": {
+        "mean_difference": -0.049999999999999996,
+        "ci95": [
+          -0.13513513513513514,
+          0.03333333333333333
+        ],
+        "groups": 33,
+        "repeats": 10000,
+        "seed": 5801,
+        "scope": "exploratory paired source-request-cluster bootstrap; not proof of local Chinese effectiveness"
+      },
+      "mrr_judged_pool": {
+        "mean_difference": -0.010843035391805417,
+        "ci95": [
+          -0.11160275080168493,
+          0.09013868310427015
+        ],
+        "groups": 33,
+        "repeats": 10000,
+        "seed": 5801,
+        "scope": "exploratory paired source-request-cluster bootstrap; not proof of local Chinese effectiveness"
+      },
+      "recall_at_5_judged_pool": {
+        "mean_difference": -0.03225563193829448,
+        "ci95": [
+          -0.10180517581833372,
+          0.0245663512613977
+        ],
+        "groups": 32,
+        "repeats": 10000,
+        "seed": 5801,
+        "scope": "exploratory paired source-request-cluster bootstrap; not proof of local Chinese effectiveness"
+      }
+    }
+  },
+  "vote_tie_code_sensitivity": {
+    "keyword": {
+      "ndcg_at_5": 0.5432779230084039,
+      "precision_at_3": 0.25,
+      "mrr_judged_pool": 0.41682930377143934,
+      "recall_at_5_judged_pool": 0.11190828402366863
+    },
+    "bm25": {
+      "ndcg_at_5": 0.5540530286287874,
+      "precision_at_3": 0.2333333333333333,
+      "mrr_judged_pool": 0.4408079391351636,
+      "recall_at_5_judged_pool": 0.165308694154848
+    },
+    "bge_m3": {
+      "ndcg_at_5": 0.6658604147205993,
+      "precision_at_3": 0.26666666666666666,
+      "mrr_judged_pool": 0.4674726662226662,
+      "recall_at_5_judged_pool": 0.18198668478020705
+    }
+  },
+  "dense_configuration": {
+    "type": "ready",
+    "load_ms": 64198.127200012095,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "dimension": 1024,
+    "backend": "bge_m3",
+    "max_length": 128,
+    "batch_size": 4,
+    "direct_gpu_load": true,
+    "parameter_dtype": "torch.float16",
+    "safetensors_backend": "pread",
+    "loader": "streamed",
+    "maximum_document_tokens": 128,
+    "documents_truncated_at_128": 0
+  },
+  "cold_load_ms": 64198.127200012095,
+  "latency_note": "single query measurements; no speed superiority claim from this benchmark",
+  "hardware": "Windows-11-10.0.26200-SP0",
+  "limitations": [
+    "English external benchmark, not new Chinese Ouhai labels",
+    "Judged-pool reranking, not full-city retrieval; pool selection can favor original systems",
+    "Pretrained-model data overlap unknown; not a newly unseen held-out claim",
+    "No model tuning or winner-driven selection",
+    "Repository has no explicit blanket license; raw data retained privately, not republished",
+    "Does not fulfill the original plan of two newly recruited local raters; method change must be disclosed"
+  ],
+  "does_not_establish_local_Chinese_effectiveness": true
+}
